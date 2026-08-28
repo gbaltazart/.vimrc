@@ -1,5 +1,5 @@
-nmap H ^
-nmap L $
+map H ^
+map L $
 
 " Syncs Vim yanks directly to the Windows clipboard
 set clipboard=unnamed
